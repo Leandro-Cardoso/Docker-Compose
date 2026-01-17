@@ -1,0 +1,5 @@
+# Framework principal
+Django>=4.2,<5.0
+
+# Servidor de aplicação para produção (essencial para Docker)
+gunicorn>=21.2.0
